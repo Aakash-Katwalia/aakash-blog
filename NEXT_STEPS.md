@@ -31,11 +31,15 @@ DNS propagation can take anywhere from a few minutes to 24 hours.
 - Add a profile photo / favicon if desired (replace `public/favicon.svg` and `public/favicon.ico`).
 - Consider adding more posts — see `HOW_TO_PUSH_CONTENT.md`.
 
-## 5. Optional: install Claude Desktop for chat-based publishing
-- Download: https://claude.ai/download
-- A config file is already waiting at `%APPDATA%\Claude\claude_desktop_config.json`, pointing Claude at GitHub's official remote MCP server.
-- On first use, Claude Desktop will prompt you to authorize GitHub access (an OAuth popup, similar to the `gh auth login` step done during setup).
-- After authorizing, you can ask Claude directly in chat to create/edit blog posts in the `Aakash-Katwalia/aakash-blog` repo and commit them — no terminal needed.
+## 5. Connect the Claude app for chat-based publishing (you already have it installed)
+Your installed Claude app uses an in-app **Connectors / Extensions** system rather than a manually-edited config file. To connect it to GitHub:
+1. Open **Settings → Connectors** (or **Extensions**) in the Claude app.
+2. Click **Add custom connector** (or **Add MCP server**).
+3. Enter:
+   - Name: `GitHub`
+   - URL: `https://api.githubcopilot.com/mcp/`
+4. Save — Claude will open a GitHub OAuth popup. Sign in with the `Aakash-Katwalia` account to authorize.
+5. Once connected, ask Claude directly in chat to create/edit files in the `Aakash-Katwalia/aakash-blog` repo and commit to `main` — no terminal needed.
 
 ## 6. Optional nice-to-haves (not required, mention if you want any built)
 - Add a newsletter signup (e.g. Buttondown free tier) linked from the blog.

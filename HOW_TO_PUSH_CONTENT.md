@@ -41,9 +41,9 @@ pubDate: 'Dec 28 2025'
 Write your post content here in Markdown.
 ```
 
-## Option B — Claude Desktop app (chat-based, no terminal)
+## Option B — Claude app (chat-based, no terminal)
 
-1. Make sure Claude Desktop is installed and connected to the GitHub MCP server (config already set up — see `NEXT_STEPS.md` step 5).
+1. Make sure the Claude app's GitHub connector is set up (Settings → Connectors → add `https://api.githubcopilot.com/mcp/` and authorize — see `NEXT_STEPS.md` step 5).
 2. In a chat with Claude, ask something like:
    > "In the Aakash-Katwalia/aakash-blog repo, create a new blog post at src/content/blog/<slug>.md with this frontmatter: title, description, pubDate, and this content: ... Then commit it to main."
 3. Claude will create the file and commit directly via GitHub's API — the Actions workflow picks it up automatically.
